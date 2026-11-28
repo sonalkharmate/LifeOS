@@ -1,0 +1,16 @@
+
+node_modules/
+
+.env
+.env.*
+!.env.example
+
+dist/
+build/
+coverage/
+
+*.log
+.DS_Store
+
+# Runtime local data store
+server/data/store.json

@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-surface":"#1e1b13","inverse-surface":"#343027","on-surface-variant":"#414843","on-error":"#ffffff","on-tertiary-container":"#ff917e","on-primary-fixed-variant":"#284e3c","surface-bright":"#fff8f0","surface-variant":"#e9e2d4","on-tertiary":"#ffffff","surface-dim":"#e1d9cb","on-secondary-fixed":"#2c1516","on-secondary":"#ffffff","surface-container":"#f5eddf","inverse-primary":"#a6d0b8","surface-tint":"#406653","inverse-on-surface":"#f8f0e2","secondary-container":"#fed2d3","outline":"#717973","secondary-fixed":"#ffdada","background":"#fff8f0","secondary":"#775657","on-primary":"#ffffff","tertiary":"#600400","on-primary-fixed":"#002113","surface-container-highest":"#e9e2d4","on-primary-container":"#90b9a2","on-background":"#1e1b13","surface":"#fff8f0","primary-fixed-dim":"#a6d0b8","surface-container-low":"#fbf3e5","error-container":"#ffdad6","on-secondary-container":"#79585a","primary-container":"#244a38","on-error-container":"#93000a","tertiary-fixed":"#ffdad4","on-tertiary-fixed-variant":"#8b190b","error":"#ba1a1a","on-tertiary-fixed":"#400200","primary-fixed":"#c2ecd3","primary":"#0b3323","on-secondary-fixed-variant":"#5d3f40","outline-variant":"#c1c8c2","tertiary-fixed-dim":"#ffb4a7","secondary-fixed-dim":"#e6bcbd","surface-container-lowest":"#ffffff","tertiary-container":"#851507","surface-container-high":"#efe7d9"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.5rem","margin-mobile":"1.25rem","gutter-sm":"1rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2.5rem","space-xs":"0.25rem","space-lg":"1.5rem","gutter-lg":"2rem","margin-tablet":"2rem","margin":"2.5rem"},"fontFamily":{"display-lg-mobile":["Newsreader"],"headline-md":["Newsreader"],"meta-italic":["Newsreader"],"body-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-lg":["Newsreader"],"label-sm":["Plus Jakarta Sans"],"headline-sm":["Newsreader"],"display-lg":["Newsreader"]},"fontSize":{"display-lg-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.015em","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"500"}],"meta-italic":["14px",{"lineHeight":"20px","letterSpacing":"0","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-md":["13px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"500"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"400"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col justify-between overflow-y-auto" style="background: rgba(251, 243, 229, 0.82); backdrop-filter: blur(20px) saturate(180%); border-right: 1px solid rgba(255, 255, 255, 0.65); box-shadow: rgba(36, 74, 56, 0.05) 0px 8px 32px 0px, rgba(255, 255, 255, 0.8) -1px 0px 1px 0px inset;"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center gap-space-sm flex-shrink-0"><img alt="LifeOS Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBvLGXMpsVbfSgvSrq72N_6OBPQ-B4fkNnalc1EpbONjFxU_Sqmk35-bPAzFhRAsh1w5VaeUv3E8WWqMU8hNya6jfntTJ1uyaL3aYeMZBxAdtI2SozLAaZw9unTmMxrsHDsy_s3uvEe206KDyhfeGsjnfJtUlbHgqN0thxPNyZ7cJj7OV0oiwR9apkbLH5honW19Vlha_U9mEFaPvJkQz0A7IZyPlBQb8tqGN8esAZx4g"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">LifeOS</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Personal OS</span></div></div><div class="px-space-md py-space-xs"><div class="px-space-sm py-space-xs flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Workspace</span><span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Intention</span></div></div><nav class="flex flex-col gap-0.5 px-space-md py-space-xs" data-active-classes="bg-primary text-on-primary font-label-md rounded-lg shadow-sm"><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="#">Dashboard</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="daily-planner" href="#">Daily Planner</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="task-manager" href="#">Task Manager</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="habit-tracker" href="#">Habit Tracker</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="goals" href="#">Goals</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="finance-tracker" href="#">Finance Tracker</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notes-journal" href="#">Notes &amp; Journal</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="health-wellness" href="#">Health &amp; Wellness</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="weekly-overview" href="#">Weekly Overview</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="monthly-overview" href="#">Monthly Overview</a><a aria-current="page" class="flex items-center px-space-md py-2 transition-colors bg-primary text-on-primary font-label-md rounded-lg shadow-sm" data-path="settings" href="#">Settings</a></nav></div><div class="p-space-md flex-shrink-0"><div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><div class="relative flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhoHvfMnFceRTQoeURVMMof1n5tOpmM9k63d7vojP6Jsac9A3ttWjUsyftJS8g-1z_uXy8r7Y4IZOlBlGOnbAllozGzGQ6pAQqdrB--7TF_JYOMEosafjxSgLahrnD53XlwgcKW9DUvyf1ViHD8ZYZFFjHiJr5VbdNaihbepRj7f0lC4myV-7VgsSJlt6wCDwzmcQNYxWcf8VwlRztEl6pYtB3eRWJo8ya1zZRJM1s"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-primary border-2 border-surface-container"></span></div><div class="flex flex-col truncate"><span class="font-label-md text-label-md text-primary truncate">Julian Vance</span><span class="font-meta-italic text-meta-italic text-on-surface-variant truncate">Deep Work</span></div></div><button class="text-on-surface-variant hover:text-primary transition-colors p-1" type="button"><span class="material-symbols-outlined text-[18px]">more_vert</span></button></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/85 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(36,74,56,0.03)]" style="background: rgba(255, 248, 240, 0.72); backdrop-filter: blur(20px) saturate(180%); border-bottom: 1px solid rgba(255, 255, 255, 0.75); box-shadow: rgba(36, 74, 56, 0.04) 0px 4px 24px 0px, rgba(255, 255, 255, 0.8) 0px -1px 1px 0px inset;"><div class="h-16 w-full px-gutter-lg flex items-center justify-between"><div class="flex items-center gap-space-md"><div class="flex items-center gap-2"><span class="font-headline-sm text-headline-sm text-primary">Wednesday, Oct 24</span><span class="text-outline-variant">•</span><span class="font-meta-italic text-meta-italic text-on-surface-variant">Focus on intention</span></div><div class="hidden xl:flex items-center px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Quarter 4 Ritual</div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-sm bg-surface-container-lowest px-space-md py-1.5 rounded-lg shadow-[0_1px_3px_0_rgba(36,74,56,0.04)]"><span class="material-symbols-outlined text-outline text-[18px]">search</span><input class="bg-transparent font-body-sm text-body-sm text-primary placeholder-on-surface-variant/40 focus:outline-none w-48 lg:w-64" placeholder="Search horizon or notes..." type="text"/><kbd class="font-label-sm text-label-sm text-outline-variant bg-surface-container px-1.5 py-0.5 rounded">⌘K</kbd></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error ring-2 ring-surface"></span></button><button class="flex items-center gap-space-xs bg-primary text-on-primary px-space-md py-2 rounded-lg font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container transition-all shadow-[0_2px_8px_-2px_rgba(36,74,56,0.12)]" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>New Entry</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhoHvfMnFceRTQoeURVMMof1n5tOpmM9k63d7vojP6Jsac9A3ttWjUsyftJS8g-1z_uXy8r7Y4IZOlBlGOnbAllozGzGQ6pAQqdrB--7TF_JYOMEosafjxSgLahrnD53XlwgcKW9DUvyf1ViHD8ZYZFFjHiJr5VbdNaihbepRj7f0lC4myV-7VgsSJlt6wCDwzmcQNYxWcf8VwlRztEl6pYtB3eRWJo8ya1zZRJM1s"/></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-tablet lg:px-margin py-space-xl">
+<!-- Top Editorial Header & Status Bar -->
+<div class="flex flex-col gap-space-sm mb-space-xl">
+<div class="flex items-center gap-space-sm text-on-surface-variant">
+<span class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Configuration &amp; Protocols</span>
+<span class="text-outline-variant font-label-sm">•</span>
+<span class="font-meta-italic text-meta-italic text-on-surface-variant">Build 2.8.4 • Workspace Engine: Synchronized</span>
+</div>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-1 max-w-3xl">
+<h1 class="font-display-lg text-display-lg text-primary tracking-tight">System Preferences &amp; Profile</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Tailor the editorial cadence, sensory interfaces, and data privacy of your LifeOS environment.</p>
+</div>
+<div class="flex items-center gap-space-sm self-start md:self-auto">
+<button class="px-space-md py-2.5 rounded-lg font-label-md text-label-md text-primary bg-surface-container hover:bg-surface-container-high transition-all shadow-sm" id="discardBtn">
+            Revert Changes
+          </button>
+<button class="flex items-center gap-space-xs px-space-lg py-2.5 rounded-lg font-label-md text-label-md text-on-primary bg-primary hover:bg-primary-container transition-all shadow-sm active:translate-y-px" id="topSaveBtn">
+<span class="material-symbols-outlined text-[18px]">check</span>
+<span>Save Modifications</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Workspace Layout: Side Nav + Settings Content Panels -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+<!-- Sub-Navigation Navigation Deck (Sticky Rail) -->
+<nav class="lg:col-span-3 sticky top-24 flex flex-col gap-space-xs p-space-sm rounded-xl bg-surface-container-low shadow-sm">
+<div class="px-space-md py-space-xs mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Navigation Deck</span>
+</div>
+<a class="settings-nav-item flex items-center justify-between px-space-md py-2.5 rounded-lg font-label-md text-label-md bg-surface-container-lowest text-primary shadow-sm transition-all" href="#profile-identity">
+<span class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">person</span>
+            Profile &amp; Identity
+          </span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+</a>
+<a class="settings-nav-item flex items-center justify-between px-space-md py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container transition-all" href="#visual-atmosphere">
+<span class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px]">palette</span>
+            Visual Atmosphere
+          </span>
+</a>
+<a class="settings-nav-item flex items-center justify-between px-space-md py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container transition-all" href="#cadence-protocols">
+<span class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px]">timelapse</span>
+            Cadence &amp; Notifications
+          </span>
+</a>
+<a class="settings-nav-item flex items-center justify-between px-space-md py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary hover:bg-surface-container transition-all" href="#vault-hardware">
+<span class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px]">sync_saved_locally</span>
+            Vault &amp; Integrations
+          </span>
+<span class="px-1.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-[10px]">3 Live</span>
+</a>
+<a class="settings-nav-item flex items-center justify-between px-space-md py-2.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-tertiary-container hover:bg-error-container/40 transition-all" href="#danger-zone">
+<span class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[18px]">warning</span>
+            Security &amp; Danger
+          </span>
+</a>
+<!-- Mini Workspace Telemetry Card -->
+<div class="mt-space-md p-space-md rounded-xl bg-surface-container-high flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Vault Integrity</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">99.4%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 99.4%;"></div>
+</div>
+<p class="font-meta-italic text-meta-italic text-on-surface-variant text-[12px] leading-relaxed">
+            Encrypted with Argon2id &amp; local keychain isolation.
+          </p>
+</div>
+</nav>
+<!-- Settings Form & Control Stack -->
+<div class="lg:col-span-9 flex flex-col gap-space-xl">
+<!-- SECTION 1: Profile & Identity -->
+<section class="scroll-mt-24 p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg" id="profile-identity">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-xs">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">Module 01</span>
+<span class="text-outline-variant">•</span>
+<span class="font-headline-md text-headline-md text-primary">Profile &amp; Persona</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Your public intellectual identity across synced ritual artifacts and shared manifestos.</p>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm self-start sm:self-auto">Primary Author</span>
+</div>
+<!-- Avatar & Editorial Snapshot -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col md:flex-row items-center gap-space-md">
+<div class="relative group">
+<img class="w-24 h-24 rounded-full object-cover shadow-sm ring-4 ring-surface" data-alt="Intimate film portrait of an intellectual architectural designer and writer with refined posture in warm soft morning directional sunlight, contemplative neutral expression, tactile linen clothes, muted earthy tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3hI-F6doPZGGPB2Jxs4qhrPPFKQ1Q56NnbZuRMi99ttPi0-OpLOA92lRU-2eXsnmy64nAzH1_bEXzKhjk5Df95PFWopFUcAyP9EutjoNuXY03FwBT5cg6EzDf0YcFKrz323U0wKhFQdspY1s1966vFazMCk8M9PAIuIx2ePelCFapJC2jM11w5-tlWMP6XZX_7udEmcf9pOcAdTFLQ58qvSqjIrS8YVO5gqL6k6ts"/>
+<button class="absolute inset-0 rounded-full bg-primary/60 text-on-primary flex flex-col items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity backdrop-blur-xs" type="button">
+<span class="material-symbols-outlined text-[20px]">photo_camera</span>
+<span class="font-label-sm text-[10px] mt-0.5">Replace</span>
+</button>
+</div>
+<div class="flex flex-col flex-1 min-w-0 text-center md:text-left">
+<div class="flex flex-col md:flex-row md:items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-primary">Julian Vance</span>
+<span class="font-meta-italic text-meta-italic text-on-surface-variant">@julianvance.journal</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Spatial theorist, independent essayist, and founder of The Kinetic Archive.</p>
+<div class="flex flex-wrap items-center justify-center md:justify-start gap-space-xs mt-2">
+<span class="px-2 py-0.5 rounded-full bg-surface text-primary font-label-sm text-label-sm shadow-xs">Europe/Zurich (CET)</span>
+<span class="px-2 py-0.5 rounded-full bg-surface text-primary font-label-sm text-label-sm shadow-xs">Quarter 4 Cycle</span>
+</div>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-surface text-primary font-label-md text-label-md hover:bg-surface-container-high transition-colors shadow-xs" type="button">
+              Upload New Portrait
+            </button>
+</div>
+<!-- Form Fields Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary">Preferred Full Name</label>
+<input class="w-full px-space-md py-2.5 rounded-lg bg-surface font-body-md text-body-md text-primary placeholder-outline focus:outline-none focus:ring-2 focus:ring-primary-container shadow-xs transition-all" type="text" value="Julian Vance"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary">Intellectual Focus / Vocation</label>
+<input class="w-full px-space-md py-2.5 rounded-lg bg-surface font-body-md text-body-md text-primary placeholder-outline focus:outline-none focus:ring-2 focus:ring-primary-container shadow-xs transition-all" type="text" value="Architectural Theorist &amp; Independent Writer"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary">Primary Dispatch Email</label>
+<input class="w-full px-space-md py-2.5 rounded-lg bg-surface font-body-md text-body-md text-primary placeholder-outline focus:outline-none focus:ring-2 focus:ring-primary-container shadow-xs transition-all" type="email" value="julian.vance@studio-zenith.ch"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary">Primary Meridian &amp; Timezone</label>
+<select class="w-full px-space-md py-2.5 rounded-lg bg-surface font-body-md text-body-md text-primary focus:outline-none focus:ring-2 focus:ring-primary-container shadow-xs transition-all appearance-none cursor-pointer">
+<option value="zurich">Zurich / Geneva (GMT+1 / CET)</option>
+<option value="london">London / Oxford (GMT+0 / BST)</option>
+<option value="kyoto">Kyoto / Tokyo (GMT+9 / JST)</option>
+<option value="newyork">New York / Boston (GMT-5 / EST)</option>
+</select>
+</div>
+</div>
+<!-- Editorial Manifesto / Mantra Input -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-primary">Daily Governing Mantra / Guiding North Star</label>
+<span class="font-meta-italic text-meta-italic text-on-surface-variant text-[12px]">Displays in your morning dispatch reflection</span>
+</div>
+<textarea class="w-full p-space-md rounded-lg bg-surface font-headline-sm text-headline-sm text-primary placeholder-outline focus:outline-none focus:ring-2 focus:ring-primary-container shadow-xs transition-all italic leading-relaxed" rows="3">“The tactile silence of dedicated thinking outweighs all manufactured urgency.”</textarea>
+</div>
+</section>
+<!-- SECTION 2: Visual Atmosphere & Aesthetic Controls -->
+<section class="scroll-mt-24 p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg" id="visual-atmosphere">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">Module 02</span>
+<span class="text-outline-variant">•</span>
+<span class="font-headline-md text-headline-md text-primary">Visual Atmosphere &amp; Materiality</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Control paper weight, glassmorphism diffusion, and typographic rhythm.</p>
+</div>
+<!-- Color Palette Archetype Selector -->
+<div class="flex flex-col gap-space-sm">
+<label class="font-label-md text-label-md text-primary">Foundational Paper Archetype</label>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Option A: Warm Oat Milk (Active) -->
+<div class="theme-card relative p-space-md rounded-xl bg-surface-container cursor-pointer shadow-sm ring-2 ring-primary transition-all flex flex-col justify-between h-36">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary font-bold">Warm Oat Milk</span>
+<span class="w-4 h-4 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[12px]">check</span>
+</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="w-5 h-5 rounded-full bg-surface shadow-xs"></div>
+<div class="w-5 h-5 rounded-full bg-primary-container shadow-xs"></div>
+<div class="w-5 h-5 rounded-full bg-secondary-container shadow-xs"></div>
+<div class="w-5 h-5 rounded-full bg-surface-container-high shadow-xs"></div>
+</div>
+<span class="font-meta-italic text-meta-italic text-on-surface-variant text-[12px]">Tactile Kinfolk minimalism with deep moss accents</span>
+</div>
+<!-- Option B: Studio Raw Paper -->
+<div class="theme-card relative p-space-md rounded-xl bg-surface-container-low cursor-pointer shadow-sm hover:bg-surface-container transition-all flex flex-col justify-between h-36">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-primary">Studio Raw Paper</span>
+<span class="w-4 h-4 rounded-full bg-surface shadow-xs"></span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="w-5 h-5 rounded-full bg-surface-container-lowest shadow-xs"></div>
+<div class="w-5 h-5 rounded-full bg-on-surface-variant shadow-xs"></div>
+<div class="w-5 h-5 rounded-full bg-surface-container-highest shadow-xs"></div>
+</div>
+<span class="font-meta-italic text-meta-italic text-on-surface-variant text-[12px]">Monochrome architectural tracing paper palette</span>
+</div>
+<!-- Option C: Midnight Obsidian -->
+<div class="theme-card relative p-space-md rounded-xl bg-inverse-surface text-inverse-on-surface cursor-pointer shadow-sm hover:bg-inverse-surface/90 transition-all flex flex-col justify-between h-36">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-inverse-on-surface">Obsidian Solitude</span>
+<span class="w-4 h-4 rounded-full bg-inverse-primary/30 shadow-xs"></span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="w-5 h-5 rounded-full bg-[#1e1b13] shadow-xs"></div>
+<div class="w-5 h-5 rounded-full bg-[#a6d0b8] shadow-xs"></div>
+<div class="w-5 h-5 rounded-full bg-[#343027] shadow-xs"></div>
+</div>
+<span class="font-meta-italic text-meta-italic text-inverse-on-surface/70 text-[12px]">Low-stimulus nocturnal environment</span>
+</div>
+</div>
+</div>
+<!-- Glassmorphism Blur Slider & Visual Live Preview -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-md text-label-md text-primary">Glassmorphic Blur Intensity</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Select frosted tactile diffusion on headers and floating navigation decks.</p>
+</div>
+<span class="px-2.5 py-1 rounded-md bg-surface text-primary font-label-md text-label-md shadow-xs" id="blurValueLabel">Deep Frosted (20px)</span>
+</div>
+<div class="flex flex-col gap-2">
+<input class="w-full accent-primary h-2 bg-surface-container rounded-lg cursor-pointer" id="blurSlider" max="32" min="4" type="range" value="20"/>
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+<span>Subtle (4px)</span>
+<span>Balanced (16px)</span>
+<span>Deep Frosted (24px)</span>
+<span>Pure Matte (32px)</span>
+</div>
+</div>
+<!-- Mini Live Backdrop Simulator -->
+<div class="relative h-24 rounded-lg overflow-hidden flex items-center justify-center p-space-md bg-gradient-to-r from-secondary-container via-surface-container-high to-primary-fixed">
+<div class="px-space-lg py- space-sm rounded-lg bg-surface/75 backdrop-blur-md shadow-md text-center" id="frostedPreview">
+<span class="font-headline-sm text-headline-sm text-primary">Tactile Glassmorphism Preview</span>
+<span class="block font-meta-italic text-meta-italic text-on-surface-variant text-[12px]">Simulating paper layer over active ambient light</span>
+</div>
+</div>
+</div>
+<!-- Typographic Scale Selection -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<label class="relative p-space-md rounded-xl bg-surface-container cursor-pointer shadow-sm ring-1 ring-primary flex items-start gap-space-md">
+<input checked="" class="mt-1 accent-primary" name="fontScale" type="radio"/>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary">Newsreader Editorial (Default)</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">High-contrast serif headings paired with clean Swiss grotesque body prose. Designed for contemplative reading.</p>
+</div>
+</label>
+<label class="relative p-space-md rounded-xl bg-surface-container-low cursor-pointer shadow-sm hover:bg-surface-container flex items-start gap-space-md">
+<input class="mt-1 accent-primary" name="fontScale" type="radio"/>
+<div class="flex flex-col">
+<span class="font-label-md text-body-lg text-primary font-bold">Sans Modern Ergonomic</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Uniform geometric sans across titles and telemetry. Focused on high-density information architecture.</p>
+</div>
+</label>
+</div>
+</section>
+<!-- SECTION 3: Rhythm & Notification Protocols -->
+<section class="scroll-mt-24 p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg" id="cadence-protocols">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">Module 03</span>
+<span class="text-outline-variant">•</span>
+<span class="font-headline-md text-headline-md text-primary">Rhythm &amp; Notification Protocols</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Protect attention reservoirs through scheduled digital silence and deliberate cadence rituals.</p>
+</div>
+<!-- Schedule Grid & Focus Settings -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Quiet Hours Card -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between gap-space-md">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-md text-label-md text-primary">Quiet Hours Sanctuary</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Suppresses all system badge alerts, reminders, and synchro pings.</p>
+</div>
+<!-- Custom Toggle Switch -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<div class="flex items-center gap-space-sm pt-2">
+<div class="flex flex-col flex-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Start Silence</span>
+<input class="mt-1 px-space-sm py-1.5 rounded-lg bg-surface font-label-md text-label-md text-primary shadow-xs" type="time" value="21:30"/>
+</div>
+<span class="text-outline-variant mt-4">→</span>
+<div class="flex flex-col flex-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Dawn Reconnect</span>
+<input class="mt-1 px-space-sm py-1.5 rounded-lg bg-surface font-label-md text-label-md text-primary shadow-xs" type="time" value="07:30"/>
+</div>
+</div>
+</div>
+<!-- Deep Focus Lock -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between gap-space-md">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-md text-label-md text-primary">Deep Focus Shield</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Automatically trigger macOS &amp; iOS Focus Modes during scheduled Deep Work blocks.</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-outline-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="font-meta-italic text-meta-italic text-on-surface-variant">Linked calendar: 'Intellectual Output'</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Active Protocol</span>
+</div>
+</div>
+</div>
+<!-- Weekly Review Trigger Schedule -->
+<div class="p-space-md rounded-xl bg-surface-container flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container-lowest flex items-center justify-center text-primary shadow-xs">
+<span class="material-symbols-outlined text-[24px]">self_improvement</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary">Automated Weekly Review Ritual</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Synthesizes journal entries, metrics, and finances into an editorial publication sheet.</p>
+</div>
+</div>
+<div class="flex items-center gap-2 self-end sm:self-auto">
+<select class="px-space-md py-2 rounded-lg bg-surface font-label-md text-label-md text-primary shadow-xs">
+<option value="sun_evening">Every Sunday at 18:00</option>
+<option value="fri_evening">Every Friday at 16:30</option>
+<option value="mon_morning">Every Monday at 08:00</option>
+</select>
+</div>
+</div>
+</section>
+<!-- SECTION 4: Connected Vaults & Hardware -->
+<section class="scroll-mt-24 p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg" id="vault-hardware">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">Module 04</span>
+<span class="text-outline-variant">•</span>
+<span class="font-headline-md text-headline-md text-primary">Connected Vaults &amp; Hardware</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Biometric streams, external knowledge graphs, and zero-knowledge storage engines.</p>
+</div>
+<!-- Integration Rows -->
+<div class="flex flex-col gap-space-sm">
+<!-- Integration 1: Oura + Apple Health -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-lg bg-surface flex items-center justify-center text-primary shadow-xs">
+<span class="material-symbols-outlined text-[22px]">vital_signs</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-primary font-bold">Biometric Telemetry (Oura Ring Gen3 &amp; Apple Health)</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-[11px] font-bold">Connected</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Syncs sleep staging, readiness scores, and HRV recovery into Daily Planner.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm self-end md:self-auto">
+<span class="font-meta-italic text-meta-italic text-on-surface-variant text-[12px]">Last synced: 12 min ago</span>
+<button class="px-space-md py-1.5 rounded-lg bg-surface text-primary font-label-sm text-label-sm hover:bg-surface-container-high transition-colors shadow-xs">Configure</button>
+</div>
+</div>
+<!-- Integration 2: Notion Cloud Vault -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-lg bg-surface flex items-center justify-center text-primary shadow-xs">
+<span class="material-symbols-outlined text-[22px]">auto_stories</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-primary font-bold">Notion Research Vault</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-[11px] font-bold">Synced</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Two-way sync of reading lists, annotated zettels, and reference bibliographies.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm self-end md:self-auto">
+<span class="font-meta-italic text-meta-italic text-on-surface-variant text-[12px]">1,420 Notes Linked</span>
+<button class="px-space-md py-1.5 rounded-lg bg-surface text-primary font-label-sm text-label-sm hover:bg-surface-container-high transition-colors shadow-xs">Manage</button>
+</div>
+</div>
+<!-- Integration 3: Local Encrypted Cold Storage -->
+<div class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-all flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-lg bg-surface flex items-center justify-center text-primary shadow-xs">
+<span class="material-symbols-outlined text-[22px]">lock</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-primary font-bold">Cold Vault Local Storage</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-[11px] font-bold">Every 24h</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Exports raw Markdown + JSON tarball to local ~/Documents/LifeOS_Archive directory.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm self-end md:self-auto">
+<button class="px-space-md py-1.5 rounded-lg bg-surface text-primary font-label-sm text-label-sm hover:bg-surface-container-high transition-colors shadow-xs">Export Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: Account Danger Zone -->
+<section class="scroll-mt-24 p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg border-l-4 border-l-tertiary" id="danger-zone">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-widest font-bold">Module 05</span>
+<span class="text-outline-variant">•</span>
+<span class="font-headline-md text-headline-md text-tertiary">Critical Operations &amp; Danger Zone</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Destructive actions regarding quarterly state, cached biometric buffers, and account keys.</p>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Danger Action 1: Archive Quarter Cycle -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary font-bold">Archive Current Strategic Cycle (Quarter 4)</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Freezes active objectives, generates an editorial epoch dossier, and clears daily scratchpads.</p>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-surface text-primary font-label-md text-label-md hover:bg-surface-container-high transition-colors shadow-xs whitespace-nowrap self-start sm:self-auto">
+                Conclude &amp; Archive Cycle
+              </button>
+</div>
+<!-- Danger Action 2: Factory Reset LifeOS Workspace -->
+<div class="p-space-md rounded-xl bg-error-container/30 flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-error-container font-bold">Hard Reset Workspace Engine</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Irreversibly wipes all local indexedDB tables, active session tokens, and cryptographic keys.</p>
+</div>
+<button class="px-space-md py-2 rounded-lg bg-tertiary text-on-tertiary font-label-md text-label-md hover:bg-tertiary-container transition-all shadow-sm whitespace-nowrap self-start sm:self-auto">
+                Purge All Data
+              </button>
+</div>
+</div>
+</section>
+<!-- Sticky Bottom Action Tray / Feedback Bar -->
+<div class="sticky bottom-6 z-30 p-space-md rounded-xl bg-surface/90 backdrop-blur-xl shadow-lg flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Unsaved modifications detected in <strong class="text-primary font-semibold">Visual Atmosphere &amp; Rhythm</strong></span>
+</div>
+<div class="flex items-center gap-space-sm w-full sm:w-auto justify-end">
+<button class="px-space-md py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors">
+              Reset to Defaults
+            </button>
+<button class="flex items-center justify-center gap-space-xs px-space-lg py-2.5 rounded-lg font-label-md text-label-md text-on-primary bg-primary hover:bg-primary-container transition-all shadow-md active:translate-y-px" id="bottomSaveBtn">
+<span class="material-symbols-outlined text-[18px]">done_all</span>
+<span>Save &amp; Apply System Configuration</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Interactive micro-interactions for settings
+  document.addEventListener('DOMContentLoaded', () => {
+    // 1. Blur Slider Live Preview feedback
+    const blurSlider = document.getElementById('blurSlider');
+    const blurLabel = document.getElementById('blurValueLabel');
+    const frostedPreview = document.getElementById('frostedPreview');
+
+    if (blurSlider && blurLabel && frostedPreview) {
+      blurSlider.addEventListener('input', (e) => {
+        const val = e.target.value;
+        blurLabel.textContent = `Frosted (${val}px)`;
+        frostedPreview.style.backdropFilter = `blur(${val}px)`;
+      });
+    }
+
+    // 2. Paper Archetype Selection feedback
+    const themeCards = document.querySelectorAll('.theme-card');
+    themeCards.forEach(card => {
+      card.addEventListener('click', () => {
+        themeCards.forEach(c => {
+          c.classList.remove('ring-2', 'ring-primary');
+          const indicator = c.querySelector('.material-symbols-outlined');
+          if (indicator) indicator.parentElement.remove();
+        });
+        card.classList.add('ring-2', 'ring-primary');
+      });
+    });
+
+    // 3. Save Notification Toast Micro-trigger
+    const saveBtns = [document.getElementById('topSaveBtn'), document.getElementById('bottomSaveBtn')];
+    saveBtns.forEach(btn => {
+      if (btn) {
+        btn.addEventListener('click', () => {
+          const originalContent = btn.innerHTML;
+          btn.innerHTML = `<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Applying Protocols...</span>`;
+          btn.disabled = true;
+          
+          setTimeout(() => {
+            btn.innerHTML = `<span class="material-symbols-outlined text-[18px]">verified</span><span>Protocols Synced</span>`;
+            setTimeout(() => {
+              btn.innerHTML = originalContent;
+              btn.disabled = false;
+            }, 1800);
+          }, 600);
+        });
+      }
+    });
+
+    // 4. Smooth Anchor Scroll Highlighting
+    const navItems = document.querySelectorAll('.settings-nav-item');
+    window.addEventListener('hashchange', () => {
+      const currentHash = window.location.hash;
+      navItems.forEach(item => {
+        if (item.getAttribute('href') === currentHash) {
+          item.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+          item.classList.remove('text-on-surface-variant');
+        } else {
+          item.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+          item.classList.add('text-on-surface-variant');
+        }
+      });
+    });
+  });
+</script></main></div>
+</body></html>

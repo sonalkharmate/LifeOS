@@ -1,0 +1,17 @@
+/* Design system CSS variables (optional) */
+:root {
+  --color-oat-milk: #F3EBDD;
+  --color-forest-green: #244A38;
+  --color-tomato-red: #E65B45;
+  --color-blush: #E9BFC0;
+}
+
+/* Utility classes (if needed) */
+.bg-oat-milk { background-color: var(--color-oat-milk); }
+.text-oat-milk { color: var(--color-oat-milk); }
+.bg-forest-green { background-color: var(--color-forest-green); }
+.text-forest-green { color: var(--color-forest-green); }
+.bg-tomato-red { background-color: var(--color-tomato-red); }
+.text-tomato-red { color: var(--color-tomato-red); }
+.bg-blush { background-color: var(--color-blush); }
+.text-blush { color: var(--color-blush); }

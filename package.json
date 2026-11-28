@@ -1,0 +1,13 @@
+{
+  "name": "lifeos-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LifeOS – Personal Life Organizer (Full-stack MERN + Google Stitch Editorial Design)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "node server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "node server/index.js"
+  }
+}

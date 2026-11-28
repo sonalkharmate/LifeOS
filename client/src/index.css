@@ -1,0 +1,129 @@
+@import "./theme/index.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-surface: #fff8f0;
+  --color-surface-bright: #fff8f0;
+  --color-surface-dim: #e1d9cb;
+  --color-surface-variant: #e9e2d4;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #fbf3e5;
+  --color-surface-container: #f5eddf;
+  --color-surface-container-high: #efe7d9;
+  --color-surface-container-highest: #e9e2d4;
+  --color-on-surface: #1e1b13;
+  --color-on-surface-variant: #414843;
+  --color-outline: #717973;
+  --color-outline-variant: #c1c8c2;
+  --color-primary: #0b3323;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #244a38;
+  --color-on-primary-container: #90b9a2;
+  --color-primary-fixed: #c2ecd3;
+  --color-secondary: #775657;
+  --color-secondary-container: #fed2d3;
+  --color-on-secondary-container: #79585a;
+  --color-tertiary: #600400;
+  --color-tertiary-container: #851507;
+  --color-tertiary-fixed: #ffdad4;
+  --color-on-tertiary-fixed: #400200;
+  --color-error-container: #ffdad6;
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-sidebar-bg: rgba(251, 243, 229, 0.78);
+  --glass-header-bg: rgba(255, 248, 240, 0.74);
+  --glass-border: rgba(255, 255, 255, 0.85);
+  --glass-blur: 18px;
+}
+
+html.theme-paper {
+  --color-surface: #f4f5f0;
+  --color-surface-bright: #fafaf7;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #eef1ea;
+  --color-surface-container: #e8ece4;
+  --color-surface-container-high: #dce8de;
+  --color-surface-container-highest: #d3ddd5;
+  --color-primary: #263c31;
+  --color-primary-container: #355243;
+  --color-secondary-container: #e9d9bd;
+  --color-on-secondary-container: #3e3422;
+  --glass-sidebar-bg: rgba(238, 241, 234, 0.84);
+  --glass-header-bg: rgba(244, 245, 240, 0.82);
+}
+
+html.dark {
+  --color-surface: #161e1a;
+  --color-surface-bright: #1c2621;
+  --color-surface-dim: #111714;
+  --color-surface-variant: #25312b;
+  --color-surface-container-lowest: #1e2823;
+  --color-surface-container-low: #19221d;
+  --color-surface-container: #212c26;
+  --color-surface-container-high: #29362f;
+  --color-surface-container-highest: #314038;
+  --color-on-surface: #e8ede9;
+  --color-on-surface-variant: #a7b4ac;
+  --color-outline: #7c8b83;
+  --color-outline-variant: #2d3b34;
+  --color-primary: #a6d0b8;
+  --color-on-primary: #0b2419;
+  --color-primary-container: #244a38;
+  --color-on-primary-container: #d8efe2;
+  --color-primary-fixed: #244a38;
+  --color-secondary: #d4a6a7;
+  --color-secondary-container: #3d2a2b;
+  --color-on-secondary-container: #f0c9ca;
+  --color-tertiary: #ff917e;
+  --color-tertiary-container: #9a2f22;
+  --color-tertiary-fixed: #4a1a15;
+  --color-on-tertiary-fixed: #ffdad4;
+  --color-error-container: #4d1a16;
+  --glass-bg: rgba(30, 40, 35, 0.72);
+  --glass-sidebar-bg: rgba(25, 34, 29, 0.85);
+  --glass-header-bg: rgba(22, 30, 26, 0.82);
+  --glass-border: rgba(166, 208, 184, 0.14);
+}
+
+@layer base {
+  html, body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-feature-settings: 'tnum' on, 'lnum' on;
+  }
+  body { overscroll-behavior: none; }
+}
+
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur)) saturate(175%);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(175%);
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 8px 30px -4px rgba(36, 74, 56, 0.05), inset 1px 1px rgba(255, 255, 255, 0.35);
+}
+
+.glass-header {
+  background: var(--glass-header-bg);
+  backdrop-filter: blur(var(--glass-blur)) saturate(180%);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(180%);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(113, 121, 115, 0.25); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(113, 121, 115, 0.45); }

@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={"darkMode":"class","theme":{"extend":{"colors":{"on-surface":"#1e1b13","inverse-surface":"#343027","on-surface-variant":"#414843","on-error":"#ffffff","on-tertiary-container":"#ff917e","on-primary-fixed-variant":"#284e3c","surface-bright":"#fff8f0","surface-variant":"#e9e2d4","on-tertiary":"#ffffff","surface-dim":"#e1d9cb","on-secondary-fixed":"#2c1516","on-secondary":"#ffffff","surface-container":"#f5eddf","inverse-primary":"#a6d0b8","surface-tint":"#406653","inverse-on-surface":"#f8f0e2","secondary-container":"#fed2d3","outline":"#717973","secondary-fixed":"#ffdada","background":"#fff8f0","secondary":"#775657","on-primary":"#ffffff","tertiary":"#600400","on-primary-fixed":"#002113","surface-container-highest":"#e9e2d4","on-primary-container":"#90b9a2","on-background":"#1e1b13","surface":"#fff8f0","primary-fixed-dim":"#a6d0b8","surface-container-low":"#fbf3e5","error-container":"#ffdad6","on-secondary-container":"#79585a","primary-container":"#244a38","on-error-container":"#93000a","tertiary-fixed":"#ffdad4","on-tertiary-fixed-variant":"#8b190b","error":"#ba1a1a","on-tertiary-fixed":"#400200","primary-fixed":"#c2ecd3","primary":"#0b3323","on-secondary-fixed-variant":"#5d3f40","outline-variant":"#c1c8c2","tertiary-fixed-dim":"#ffb4a7","secondary-fixed-dim":"#e6bcbd","surface-container-lowest":"#ffffff","tertiary-container":"#851507","surface-container-high":"#efe7d9"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1.5rem","margin-mobile":"1.25rem","gutter-sm":"1rem","space-sm":"0.5rem","space-md":"1rem","space-xl":"2.5rem","space-xs":"0.25rem","space-lg":"1.5rem","gutter-lg":"2rem","margin-tablet":"2rem","margin":"2.5rem"},"fontFamily":{"display-lg-mobile":["Newsreader"],"headline-md":["Newsreader"],"meta-italic":["Newsreader"],"body-md":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-lg":["Newsreader"],"label-sm":["Plus Jakarta Sans"],"headline-sm":["Newsreader"],"display-lg":["Newsreader"]},"fontSize":{"display-lg-mobile":["36px",{"lineHeight":"44px","letterSpacing":"-0.015em","fontWeight":"400"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"500"}],"meta-italic":["14px",{"lineHeight":"20px","letterSpacing":"0","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-md":["13px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"400"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"500"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"400"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col justify-between overflow-y-auto" style="background: rgba(251, 243, 229, 0.82); backdrop-filter: blur(20px) saturate(180%); border-right: 1px solid rgba(255, 255, 255, 0.65); box-shadow: rgba(36, 74, 56, 0.05) 0px 8px 32px 0px, rgba(255, 255, 255, 0.8) -1px 0px 1px 0px inset;"><div class="flex flex-col"><div class="h-16 px-space-lg flex items-center gap-space-sm flex-shrink-0"><img alt="LifeOS Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBvLGXMpsVbfSgvSrq72N_6OBPQ-B4fkNnalc1EpbONjFxU_Sqmk35-bPAzFhRAsh1w5VaeUv3E8WWqMU8hNya6jfntTJ1uyaL3aYeMZBxAdtI2SozLAaZw9unTmMxrsHDsy_s3uvEe206KDyhfeGsjnfJtUlbHgqN0thxPNyZ7cJj7OV0oiwR9apkbLH5honW19Vlha_U9mEFaPvJkQz0A7IZyPlBQb8tqGN8esAZx4g"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">LifeOS</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Personal OS</span></div></div><div class="px-space-md py-space-xs"><div class="px-space-sm py-space-xs flex items-center justify-between"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Workspace</span><span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Intention</span></div></div><nav class="flex flex-col gap-0.5 px-space-md py-space-xs" data-active-classes="bg-primary text-on-primary font-label-md rounded-lg shadow-sm"><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="dashboard" href="#">Dashboard</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="daily-planner" href="#">Daily Planner</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="task-manager" href="#">Task Manager</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="habit-tracker" href="#">Habit Tracker</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="goals" href="#">Goals</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="finance-tracker" href="#">Finance Tracker</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="notes-journal" href="#">Notes &amp; Journal</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="health-wellness" href="#">Health &amp; Wellness</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="weekly-overview" href="#">Weekly Overview</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="monthly-overview" href="#">Monthly Overview</a><a class="flex items-center px-space-md py-2 rounded-lg font-body-md text-body-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#">Settings</a></nav></div><div class="p-space-md flex-shrink-0"><div class="p-space-sm rounded-xl bg-surface-container flex items-center justify-between"><div class="flex items-center gap-space-sm min-w-0"><div class="relative flex-shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhoHvfMnFceRTQoeURVMMof1n5tOpmM9k63d7vojP6Jsac9A3ttWjUsyftJS8g-1z_uXy8r7Y4IZOlBlGOnbAllozGzGQ6pAQqdrB--7TF_JYOMEosafjxSgLahrnD53XlwgcKW9DUvyf1ViHD8ZYZFFjHiJr5VbdNaihbepRj7f0lC4myV-7VgsSJlt6wCDwzmcQNYxWcf8VwlRztEl6pYtB3eRWJo8ya1zZRJM1s"/><span class="absolute bottom-0 right-0 w-2.5 h-2.5 rounded-full bg-primary border-2 border-surface-container"></span></div><div class="flex flex-col truncate"><span class="font-label-md text-label-md text-primary truncate">Julian Vance</span><span class="font-meta-italic text-meta-italic text-on-surface-variant truncate">Deep Work</span></div></div><button class="text-on-surface-variant hover:text-primary transition-colors p-1" type="button"><span class="material-symbols-outlined text-[18px]">more_vert</span></button></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/85 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(36,74,56,0.03)]" style="background: rgba(255, 248, 240, 0.72); backdrop-filter: blur(20px) saturate(180%); border-bottom: 1px solid rgba(255, 255, 255, 0.75); box-shadow: rgba(36, 74, 56, 0.04) 0px 4px 24px 0px, rgba(255, 255, 255, 0.8) 0px -1px 1px 0px inset;"><div class="h-16 w-full px-gutter-lg flex items-center justify-between"><div class="flex items-center gap-space-md"><div class="flex items-center gap-2"><span class="font-headline-sm text-headline-sm text-primary">Wednesday, Oct 24</span><span class="text-outline-variant">•</span><span class="font-meta-italic text-meta-italic text-on-surface-variant">Focus on intention</span></div><div class="hidden xl:flex items-center px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Quarter 4 Ritual</div></div><div class="flex items-center gap-space-md"><div class="hidden md:flex items-center gap-space-sm bg-surface-container-lowest px-space-md py-1.5 rounded-lg shadow-[0_1px_3px_0_rgba(36,74,56,0.04)]"><span class="material-symbols-outlined text-outline text-[18px]">search</span><input class="bg-transparent font-body-sm text-body-sm text-primary placeholder-on-surface-variant/40 focus:outline-none w-48 lg:w-64" placeholder="Search horizon or notes..." type="text"/><kbd class="font-label-sm text-label-sm text-outline-variant bg-surface-container px-1.5 py-0.5 rounded">⌘K</kbd></div><button class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error ring-2 ring-surface"></span></button><button class="flex items-center gap-space-xs bg-primary text-on-primary px-space-md py-2 rounded-lg font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container transition-all shadow-[0_2px_8px_-2px_rgba(36,74,56,0.12)]" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>New Entry</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhoHvfMnFceRTQoeURVMMof1n5tOpmM9k63d7vojP6Jsac9A3ttWjUsyftJS8g-1z_uXy8r7Y4IZOlBlGOnbAllozGzGQ6pAQqdrB--7TF_JYOMEosafjxSgLahrnD53XlwgcKW9DUvyf1ViHD8ZYZFFjHiJr5VbdNaihbepRj7f0lC4myV-7VgsSJlt6wCDwzmcQNYxWcf8VwlRztEl6pYtB3eRWJo8ya1zZRJM1s"/></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="max-w-[1440px] w-full mx-auto px-gutter-lg py-space-lg flex flex-col gap-space-xl">
+<!-- Editorial Page Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase">Somatic Architecture / Vitality &amp; Rest</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Circadian Phase III</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Health, Recovery &amp; Movement</h1>
+<p class="font-meta-italic text-meta-italic text-on-surface-variant max-w-xl">
+          An intentional ledger for physiological restoration, deliberate exertion, and fluid balance.
+        </p>
+</div>
+<div class="flex items-center gap-space-sm self-start md:self-auto">
+<div class="px-space-md py-2 rounded-full bg-secondary-container text-on-secondary-container flex items-center gap-2 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-md text-label-md">Optimal Recovery Score: 92%</span>
+</div>
+<button class="flex items-center gap-1.5 bg-primary text-on-primary px-space-md py-2.5 rounded-lg font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container transition-all shadow-[0_2px_8px_-2px_rgba(36,74,56,0.12)]" id="quick-log-btn">
+<span class="material-symbols-outlined text-[18px]">add_circle</span>
+<span>Log Vitals &amp; Workout</span>
+</button>
+</div>
+</div>
+<!-- Top Vitals Quad Bento Grid (Frosted Glass Tactile Cards) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- 1. Sleep Cadence Card -->
+<div class="p-space-lg rounded-xl bg-surface-container-low/90 backdrop-blur-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[20px]">bedtime</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Sleep Cadence</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">94% Efficacy</span>
+</div>
+<div class="my-space-md">
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-primary tracking-tight">8h 12m</span>
+<span class="font-meta-italic text-meta-italic text-on-surface-variant">circadian lock</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Deep: <strong class="text-primary">2h 15m</strong> · REM: <strong class="text-primary">1h 48m</strong></p>
+</div>
+<!-- Smooth Hypnogram Wave Visual -->
+<div class="pt-2">
+<svg class="w-full h-11 text-primary-container" fill="none" preserveaspectratio="none" viewbox="0 0 200 44">
+<path d="M0,28 C20,28 30,10 50,14 C70,18 80,38 100,32 C120,26 130,8 150,12 C170,16 185,24 200,20 L200,44 L0,44 Z" fill="currentColor" fill-opacity="0.12"></path>
+<path d="M0,28 C20,28 30,10 50,14 C70,18 80,38 100,32 C120,26 130,8 150,12 C170,16 185,24 200,20" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<!-- 2. Hydration Ledger Card -->
+<div class="p-space-lg rounded-xl bg-surface-container-low/90 backdrop-blur-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[20px]">water_drop</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Hydration</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary">On Pace (+250ml)</span>
+</div>
+<div class="my-space-md">
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-primary tracking-tight" id="hydration-val">2.8L</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ 3.2L Target</span>
+</div>
+<!-- Custom tactile cup indicators -->
+<div class="flex items-center gap-2 mt-2" id="cup-row">
+<button class="cup-btn w-6 h-8 rounded-sm bg-primary text-on-primary flex items-center justify-center transition-transform hover:scale-105" title="Glass 1: 500ml">
+<span class="material-symbols-outlined text-[14px]">local_drink</span>
+</button>
+<button class="cup-btn w-6 h-8 rounded-sm bg-primary text-on-primary flex items-center justify-center transition-transform hover:scale-105" title="Glass 2: 500ml">
+<span class="material-symbols-outlined text-[14px]">local_drink</span>
+</button>
+<button class="cup-btn w-6 h-8 rounded-sm bg-primary text-on-primary flex items-center justify-center transition-transform hover:scale-105" title="Glass 3: 500ml">
+<span class="material-symbols-outlined text-[14px]">local_drink</span>
+</button>
+<button class="cup-btn w-6 h-8 rounded-sm bg-primary text-on-primary flex items-center justify-center transition-transform hover:scale-105" title="Glass 4: 500ml">
+<span class="material-symbols-outlined text-[14px]">local_drink</span>
+</button>
+<button class="cup-btn w-6 h-8 rounded-sm bg-primary text-on-primary flex items-center justify-center transition-transform hover:scale-105" title="Glass 5: 500ml">
+<span class="material-symbols-outlined text-[14px]">local_drink</span>
+</button>
+<button class="cup-btn w-6 h-8 rounded-sm bg-surface-container-highest text-outline flex items-center justify-center transition-transform hover:scale-105" id="add-cup-btn" title="Glass 6: +400ml">
+<span class="material-symbols-outlined text-[14px]">add</span>
+</button>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-full rounded-full transition-all duration-300" id="hydration-bar" style="width: 87.5%;"></div>
+</div>
+</div>
+<!-- 3. Movement & Exertion -->
+<div class="p-space-lg rounded-xl bg-surface-container-low/90 backdrop-blur-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[20px]">fitness_center</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Movement Strain</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Active Day</span>
+</div>
+<div class="my-space-md">
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-primary tracking-tight">8,420</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">steps</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">45m Kettlebell &amp; Mobility · <span class="text-primary font-medium">520 kcal</span></p>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span>Strain index: 12.8 / 18</span>
+</div>
+</div>
+<!-- 4. Heart Rate Variability (HRV) -->
+<div class="p-space-lg rounded-xl bg-surface-container-low/90 backdrop-blur-md shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[20px]">ecg_heart</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Autonomic Tone</span>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">Restorative</span>
+</div>
+<div class="my-space-md">
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-primary tracking-tight">78<span class="text-headline-md font-body-md font-normal text-on-surface-variant ml-1">ms</span></span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Parasympathetic baseline +8ms above 30d avg.</p>
+</div>
+<!-- Sparkline indicator with subtle Tomato peak threshold alert -->
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary">RHR: 48 bpm</span>
+<span class="font-label-sm text-label-sm text-tertiary font-medium">Peak exertion: 164 bpm</span>
+</div>
+</div>
+</div>
+<!-- Biometric Rhythm & Energy Architecture (Chart + Visual Canvas) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- 7-Day Sleep vs Energy Dynamics Chart -->
+<div class="lg:col-span-8 p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Chronobiological Rhythm</span>
+<h2 class="font-headline-md text-headline-md text-primary">Sleep Architecture vs. Daily Energy Capacity</h2>
+</div>
+<div class="flex items-center gap-4 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-sm bg-primary"></span>
+<span>Sleep Duration</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-3 h-3 rounded-full bg-secondary-container"></span>
+<span>Perceived Energy</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+<span>Deficit Flag</span>
+</div>
+</div>
+</div>
+<!-- Inline Visual Chart (SVG Canvas) -->
+<div class="relative w-full h-64 bg-surface-container-low rounded-lg p-space-md flex flex-col justify-between overflow-hidden">
+<!-- Background Grid lines -->
+<div class="absolute inset-0 flex flex-col justify-between p-space-md pointer-events-none opacity-40">
+<div class="w-full border-b border-outline-variant/30 text-right"><span class="font-label-sm text-[9px] text-outline">10h / 100%</span></div>
+<div class="w-full border-b border-outline-variant/30 text-right"><span class="font-label-sm text-[9px] text-outline">8h / 80%</span></div>
+<div class="w-full border-b border-outline-variant/30 text-right"><span class="font-label-sm text-[9px] text-outline">6h / 60%</span></div>
+<div class="w-full border-b border-outline-variant/30 text-right"><span class="font-label-sm text-[9px] text-outline">4h / 40%</span></div>
+</div>
+<!-- Chart Bars and Spline -->
+<div class="relative z-10 h-full flex items-end justify-between px-2 pt-6">
+<!-- Thu -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-9 bg-primary/80 rounded-t-md hover:bg-primary transition-all relative flex flex-col items-center" style="height: 140px;">
+<span class="opacity-0 group-hover:opacity-100 absolute -top-6 text-[10px] bg-primary text-on-primary px-1 rounded transition-opacity">7.5h</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Thu</span>
+</div>
+<!-- Fri -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-9 bg-primary/80 rounded-t-md hover:bg-primary transition-all relative flex flex-col items-center" style="height: 156px;">
+<span class="opacity-0 group-hover:opacity-100 absolute -top-6 text-[10px] bg-primary text-on-primary px-1 rounded transition-opacity">8.1h</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Fri</span>
+</div>
+<!-- Sat -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-9 bg-primary/80 rounded-t-md hover:bg-primary transition-all relative flex flex-col items-center" style="height: 170px;">
+<span class="opacity-0 group-hover:opacity-100 absolute -top-6 text-[10px] bg-primary text-on-primary px-1 rounded transition-opacity">8.8h</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sat</span>
+</div>
+<!-- Sun (Deficit Warning - Tomato Red accent) -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-9 bg-tertiary-container/80 rounded-t-md hover:bg-tertiary-container transition-all relative flex flex-col items-center" style="height: 98px;">
+<span class="w-2 h-2 rounded-full bg-tertiary absolute -top-3"></span>
+<span class="opacity-0 group-hover:opacity-100 absolute -top-8 text-[10px] bg-tertiary text-on-tertiary px-1 rounded transition-opacity">5.2h Deficit</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-semibold">Sun</span>
+</div>
+<!-- Mon -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-9 bg-primary/80 rounded-t-md hover:bg-primary transition-all relative flex flex-col items-center" style="height: 148px;">
+<span class="opacity-0 group-hover:opacity-100 absolute -top-6 text-[10px] bg-primary text-on-primary px-1 rounded transition-opacity">7.8h</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Mon</span>
+</div>
+<!-- Tue -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-9 bg-primary/80 rounded-t-md hover:bg-primary transition-all relative flex flex-col items-center" style="height: 152px;">
+<span class="opacity-0 group-hover:opacity-100 absolute -top-6 text-[10px] bg-primary text-on-primary px-1 rounded transition-opacity">8.0h</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tue</span>
+</div>
+<!-- Wed (Today) -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-9 bg-primary rounded-t-md ring-2 ring-primary-fixed relative flex flex-col items-center shadow-md" style="height: 160px;">
+<span class="opacity-0 group-hover:opacity-100 absolute -top-6 text-[10px] bg-primary text-on-primary px-1 rounded transition-opacity">8.2h Optimal</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">Today</span>
+</div>
+</div>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container flex items-center justify-between text-body-sm text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">insights</span>
+<span>Sleep debt resolved after Sunday's travel. Circadian stability at <strong class="text-primary font-semibold">96% sync</strong>.</span>
+</div>
+<span class="font-meta-italic text-meta-italic text-secondary">Target bedtime: 22:45</span>
+</div>
+</div>
+<!-- Right Editorial Somatic Focus -->
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<!-- Photographic Visual Editorial Card -->
+<div class="relative rounded-xl overflow-hidden shadow-sm h-52 group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Minimalist sunlit aesthetic yoga studio with natural oak wood floor, organic linen meditation cushion, ceramic warm oat tea bowl, and green monstera leaf casting gentle artistic morning shadows in quiet editorial light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEr6IfGmRAOZqjTj9lnLSTKBFWtkk3Ugb0Pd3pjNEqO_hRN8jy_DSTpnzJkfhvbfqfsBxMZerlZkslJnbEmygTiHuYOQ03J3GGR9sES8VPeSzG5vWWDbkS8nF8Bj-XBEW-mdRNdC0YvlwIm8OqKc9LDu_oPcRXqYTE4J5DaTa0PcKikmWywkZ90DSLw7O2lCT7brHOkKNvPUtEMmQDJv0D7dFTC27Jz4rFPdfHEwHf"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/85 via-primary/30 to-transparent p-space-md flex flex-col justify-end text-on-primary">
+<span class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-wider">Morning Mindfulness</span>
+<p class="font-headline-sm text-headline-sm leading-snug">"The body stores what the mind tries to dismiss."</p>
+<span class="font-meta-italic text-meta-italic text-on-primary-container text-xs mt-1">20m breathwork completed at 06:40</span>
+</div>
+</div>
+<!-- Recovery Protocol Checklist -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-3">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Today's Restoration Anchors</span>
+<label class="flex items-center justify-between p-2 rounded-lg bg-surface-container-lowest hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-0 cursor-pointer accent-primary" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface line-through opacity-70">Magnesium Glycinate (400mg)</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Post-dinner</span>
+</label>
+<label class="flex items-center justify-between p-2 rounded-lg bg-surface-container-lowest hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input checked="" class="w-4 h-4 rounded text-primary focus:ring-0 cursor-pointer accent-primary" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-on-surface line-through opacity-70">Infrared Sauna (25 min @ 65°C)</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Completed</span>
+</label>
+<label class="flex items-center justify-between p-2 rounded-lg bg-surface-container-lowest hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-2.5">
+<input class="w-4 h-4 rounded text-primary focus:ring-0 cursor-pointer accent-primary" type="checkbox"/>
+<span class="font-body-sm text-body-sm text-primary font-medium">Digital Sunset (All screens off)</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary">21:30</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Movement Splits & Regimen Details -->
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Periodization &amp; Resistance</span>
+<h2 class="font-headline-md text-headline-md text-primary">Weekly Movement Split &amp; Exercise Log</h2>
+</div>
+<div class="hidden sm:flex items-center gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Meso-cycle: Accumulation W3</span>
+</div>
+</div>
+<!-- Weekly Schedule Strip -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-space-sm">
+<!-- Monday -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="font-label-sm text-label-sm font-bold">MON</span>
+<span class="material-symbols-outlined text-primary text-[16px]">check_circle</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Postural Strength</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Deadlifts, Scapular rows, Core bracing</p>
+</div>
+<span class="mt-3 font-label-sm text-label-sm text-secondary">RPE: 7.5 · 58 min</span>
+</div>
+<!-- Tuesday -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="font-label-sm text-label-sm font-bold">TUE</span>
+<span class="material-symbols-outlined text-primary text-[16px]">check_circle</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Zone 2 Aerobic</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Incline ruck &amp; Concept2 rowing</p>
+</div>
+<span class="mt-3 font-label-sm text-label-sm text-secondary">RPE: 5.0 · 45 min</span>
+</div>
+<!-- Wednesday (Today) Active -->
+<div class="p-space-md rounded-xl bg-primary text-on-primary shadow-md flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between text-on-primary-container mb-1">
+<span class="font-label-sm text-label-sm font-bold text-primary-fixed">WED · TODAY</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm">Active Session</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-surface-bright">Somatic Breath &amp; Mobility</h3>
+<p class="font-body-sm text-body-sm text-on-primary-container mt-1">Thoracic flow, kettlebell halos, psoas release</p>
+</div>
+<span class="mt-3 font-label-sm text-label-sm text-primary-fixed">Target: Parasympathetic activation</span>
+</div>
+<!-- Thursday -->
+<div class="p-space-md rounded-xl bg-surface-container-low shadow-sm flex flex-col justify-between opacity-85">
+<div>
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="font-label-sm text-label-sm font-bold">THU</span>
+<span class="font-label-sm text-label-sm text-outline">Tomorrow</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Heavy Compound</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Front squats, overhead press, pull-ups</p>
+</div>
+<span class="mt-3 font-label-sm text-label-sm text-on-surface-variant">Scheduled: 07:15 AM</span>
+</div>
+</div>
+<!-- Specific Workout Execution Log Table -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">timer</span>
+</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary">Today's Resistance &amp; Tension Log</h4>
+<span class="font-meta-italic text-meta-italic text-on-surface-variant">Session tempo: 3-1-1-0 with nasal-only breathing</span>
+</div>
+</div>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container text-primary font-label-sm text-label-sm hover:bg-surface-container-high transition-colors">
+            + Append Set
+          </button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-2">Movement Exercise</th>
+<th class="py-2">Cadence / Tempo</th>
+<th class="py-2">Volume (Sets × Reps)</th>
+<th class="py-2">Load (kg)</th>
+<th class="py-2">RPE Rate</th>
+<th class="py-2 text-right">State</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-body-sm text-primary">
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 font-medium flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  Kettlebell Goblet Squat
+                </td>
+<td class="py-3 text-on-surface-variant font-mono">3-2-1-0</td>
+<td class="py-3">4 × 10 reps</td>
+<td class="py-3 font-medium">32.0 kg</td>
+<td class="py-3 text-secondary">RPE 7.0</td>
+<td class="py-3 text-right">
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">Completed</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 font-medium flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  Single-Arm Kettlebell Windmill
+                </td>
+<td class="py-3 text-on-surface-variant font-mono">2-1-2-1</td>
+<td class="py-3">3 × 8 reps/side</td>
+<td class="py-3 font-medium">16.0 kg</td>
+<td class="py-3 text-secondary">RPE 6.5</td>
+<td class="py-3 text-right">
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">Completed</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 font-medium flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  Hanging Scapular Retractions
+                </td>
+<td class="py-3 text-on-surface-variant font-mono">2-3-1-0</td>
+<td class="py-3">4 × 6 reps</td>
+<td class="py-3 font-medium">Bodyweight</td>
+<td class="py-3 text-secondary">RPE 8.0</td>
+<td class="py-3 text-right">
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">Completed</span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="py-3 font-medium flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                  90/90 Hip Mobility &amp; Psoas Hold
+                </td>
+<td class="py-3 text-on-surface-variant font-mono">Isometric</td>
+<td class="py-3">3 × 45s holds</td>
+<td class="py-3 font-medium">—</td>
+<td class="py-3 text-secondary">RPE 5.0</td>
+<td class="py-3 text-right">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">In Progress</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+<!-- Nutrition & Micronutrient Balance + Mindful Eating Editorial -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Macro & Micro Rings Module -->
+<div class="lg:col-span-6 p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Nourishment Architecture</span>
+<h3 class="font-headline-md text-headline-md text-primary">Macronutrient &amp; Fuel Distribution</h3>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-space-lg">
+<!-- Circular SVG Donut Chart representing Clean Fuel -->
+<div class="relative w-36 h-36 flex-shrink-0 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<!-- Background Ring -->
+<circle class="text-surface-container-high" cx="50" cy="50" fill="none" r="38" stroke="currentColor" stroke-width="12"></circle>
+<!-- Protein (Primary Green 40%) -->
+<circle class="text-primary" cx="50" cy="50" fill="none" r="38" stroke="currentColor" stroke-dasharray="238.7" stroke-dashoffset="95.5" stroke-width="12"></circle>
+<!-- Fats (Secondary Ochre/Muted Red 30%) -->
+<circle class="text-secondary" cx="50" cy="50" fill="none" r="38" stroke="currentColor" stroke-dasharray="238.7" stroke-dashoffset="167" stroke-width="12"></circle>
+<!-- Carbs (Blush Pink 30%) -->
+<circle class="text-secondary-container" cx="50" cy="50" fill="none" r="38" stroke="currentColor" stroke-dasharray="238.7" stroke-dashoffset="210" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">2,140</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase">kcal intake</span>
+</div>
+</div>
+<!-- Macro Detailed Breakdown -->
+<div class="flex flex-col gap-space-sm w-full">
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<span class="font-label-md text-label-md text-primary">Protein</span>
+</div>
+<span class="font-body-sm text-body-sm text-primary font-semibold">168g <span class="text-on-surface-variant font-normal">/ 175g</span></span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary"></span>
+<span class="font-label-md text-label-md text-secondary">Healthy Fats</span>
+</div>
+<span class="font-body-sm text-body-sm text-primary font-semibold">72g <span class="text-on-surface-variant font-normal">/ 70g</span></span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary-container"></span>
+<span class="font-label-md text-label-md text-on-secondary-container">Complex Carbs</span>
+</div>
+<span class="font-body-sm text-body-sm text-primary font-semibold">205g <span class="text-on-surface-variant font-normal">/ 220g</span></span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2 text-on-surface-variant font-label-sm text-label-sm">
+<span>Micronutrient Score: <strong class="text-primary font-semibold">9.4/10</strong></span>
+<span class="text-secondary font-medium">Intermittent Window: 16:8 (Fasting @ 19:30)</span>
+</div>
+</div>
+<!-- Mindful Eating Reflection & Somatic Journaling -->
+<div class="lg:col-span-6 p-space-lg rounded-xl bg-surface-container flex flex-col justify-between gap-space-md">
+<div>
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest">Somatic Reflection</span>
+<span class="font-meta-italic text-meta-italic text-on-surface-variant">Post-prandial note</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary">Sensory &amp; Satiety Journal</h3>
+</div>
+<div class="p-space-md rounded-lg bg-surface-container-lowest/80 backdrop-blur-sm flex flex-col gap-2 relative">
+<span class="material-symbols-outlined text-secondary-container absolute top-3 right-3 text-[32px] opacity-40">format_quote</span>
+<p class="font-meta-italic text-meta-italic text-on-surface leading-relaxed pr-6">
+            "Lunch had clean roasted wild salmon, tender steamed broccolini, and warm sweet potato mash. Digestion felt zero lethargy—cognitive clarity sustained throughout the 14:00 deep work block without caffeine top-up."
+          </p>
+<div class="flex items-center gap-2 mt-2 pt-2 border-t border-surface-container">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Zero Bloat</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">High Satiety</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-label-sm">Blood Sugar: Stable</span>
+</div>
+</div>
+<!-- Quick Log Interaction -->
+<div class="flex items-center gap-2">
+<input class="w-full px-space-md py-2 rounded-lg bg-surface-container-lowest text-primary placeholder-on-surface-variant/50 font-body-sm text-body-sm focus:outline-none" placeholder="Record intuitive somatic observation..." type="text"/>
+<button class="flex-shrink-0 px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-colors">
+            Save Note
+          </button>
+</div>
+</div>
+</div>
+<!-- Modals / Quick Log Flyout (Interactive vanilla JavaScript) -->
+<div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm hidden items-center justify-center p-4" id="log-modal">
+<div class="w-full max-w-lg bg-surface-container-lowest rounded-2xl p-space-lg shadow-xl flex flex-col gap-space-md animate-in fade-in zoom-in-95 duration-200">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">health_metrics</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Log Physiological Entry</h3>
+</div>
+<button class="p-1 rounded-lg text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors" id="close-modal-btn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-space-sm text-body-sm">
+<div>
+<label class="font-label-sm text-label-sm text-secondary uppercase">Metric Type</label>
+<div class="grid grid-cols-3 gap-2 mt-1">
+<button class="py-2 px-3 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm">Workout</button>
+<button class="py-2 px-3 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-container-high">Sleep Score</button>
+<button class="py-2 px-3 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-container-high">HRV &amp; Vitals</button>
+</div>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-secondary uppercase">Session Title</label>
+<input class="w-full mt-1 p-2 rounded-lg bg-surface-container text-primary font-body-sm focus:outline-none" type="text" value="Zone 2 Conditioning &amp; Ruck"/>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div>
+<label class="font-label-sm text-label-sm text-secondary uppercase">Duration (mins)</label>
+<input class="w-full mt-1 p-2 rounded-lg bg-surface-container text-primary font-body-sm focus:outline-none" type="number" value="45"/>
+</div>
+<div>
+<label class="font-label-sm text-label-sm text-secondary uppercase">RPE (1-10)</label>
+<input class="w-full mt-1 p-2 rounded-lg bg-surface-container text-primary font-body-sm focus:outline-none" step="0.5" type="number" value="6.5"/>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-end gap-2 pt-space-xs">
+<button class="px-space-md py-2 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors" id="cancel-modal-btn">
+            Cancel
+          </button>
+<button class="px-space-md py-2 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-colors" id="commit-modal-btn">
+            Commit Entry
+          </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+    // Incremental Hydration Logic
+    const addCupBtn = document.getElementById('add-cup-btn');
+    const hydrationVal = document.getElementById('hydration-val');
+    const hydrationBar = document.getElementById('hydration-bar');
+    let currentLiters = 2.8;
+    const targetLiters = 3.2;
+
+    if (addCupBtn) {
+      addCupBtn.addEventListener('click', () => {
+        if (currentLiters < 3.8) {
+          currentLiters = +(currentLiters + 0.25).toFixed(2);
+          hydrationVal.textContent = currentLiters + 'L';
+          const pct = Math.min(100, (currentLiters / targetLiters) * 100);
+          hydrationBar.style.width = pct + '%';
+          addCupBtn.classList.remove('bg-surface-container-highest', 'text-outline');
+          addCupBtn.classList.add('bg-primary', 'text-on-primary');
+          addCupBtn.innerHTML = '<span class="material-symbols-outlined text-[14px]">local_drink</span>';
+        }
+      });
+    }
+
+    // Modal Interaction Logic
+    const quickLogBtn = document.getElementById('quick-log-btn');
+    const logModal = document.getElementById('log-modal');
+    const closeModalBtn = document.getElementById('close-modal-btn');
+    const cancelModalBtn = document.getElementById('cancel-modal-btn');
+    const commitModalBtn = document.getElementById('commit-modal-btn');
+
+    function openModal() {
+      if (logModal) {
+        logModal.classList.remove('hidden');
+        logModal.classList.add('flex');
+      }
+    }
+
+    function closeModal() {
+      if (logModal) {
+        logModal.classList.add('hidden');
+        logModal.classList.remove('flex');
+      }
+    }
+
+    if (quickLogBtn) quickLogBtn.addEventListener('click', openModal);
+    if (closeModalBtn) closeModalBtn.addEventListener('click', closeModal);
+    if (cancelModalBtn) cancelModalBtn.addEventListener('click', closeModal);
+    if (commitModalBtn) commitModalBtn.addEventListener('click', closeModal);
+
+    // Keyboard dismissal
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && logModal && !logModal.classList.contains('hidden')) {
+        closeModal();
+      }
+    });
+  </script>
+</div></main></div>
+</body></html>
